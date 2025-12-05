@@ -1,0 +1,11 @@
+# Minimal deps for the LangChain agent scaffold
+langchain
+openai
+pandas
+tabulate
+streamlit
+python-dotenv
+
+# Optional: add vector DBs or other tools as needed, e.g.:
+# chromadb
+# faiss-cpu
